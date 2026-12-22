@@ -54,7 +54,7 @@ Git is a Control version software. It's very usefull for control the changes in 
 
 ## Why use branches 
 Suppose we have main project and we want to add some features to it. It is risky (and maybe not clean) to work on the main file. Git has a solution for us, **Branches**. 
-![Git branches](git_branch.png)
+![Git branches](assets/images/git_branch.png)
 ## Commands
 ``` git branch ``` : Shows us Branches (And what branch we are currently working)
 
@@ -125,7 +125,7 @@ For generate secure sign we use **gpg**.
 
 In git : 
 ```git config --global user.signinkey KEY``` This change sign key in git to one We already create with gpg. But What is KEY? in the image below the phrase in 'sec' line after '/' is KEY. and the below one is public key.
-![](gpg_key_sample.png)
+![](assets/images/gpg_key_sample.png)
 
 ```git tag -s TagName -m "Message"``` Sign the Tag. 
 To show tag with sign use ```git show TagName```
